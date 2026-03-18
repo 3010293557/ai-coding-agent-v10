@@ -1,0 +1,45 @@
+########################################
+# 🔥 基础模型
+########################################
+model = "gpt-5.1-codex-max"
+model_reasoning_effort = "high"
+
+########################################
+# 🔐 权限（稳定优先）
+########################################
+approval_policy = "on-request"
+
+########################################
+# 📁 执行模式（本机开发）
+########################################
+sandbox_mode = "workspace-write"
+
+########################################
+# 🧠 Shell 环境
+########################################
+[shell_environment_policy]
+inherit = "all"
+
+########################################
+# ⚙️ MCP（只保留 Serena）
+########################################
+[mcp_servers.serena]
+command = "uvx"
+args = [
+  "--from",
+  "git+https://github.com/oraios/serena",
+  "serena",
+  "start-mcp-server",
+  "--context",
+  "codex"
+]
+
+########################################
+# 🧩 Profiles（可选）
+########################################
+
+[profiles.auto]
+approval_policy = "never"
+
+[profiles.safe]
+approval_policy = "on-request"

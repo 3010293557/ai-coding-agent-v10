@@ -1,0 +1,38 @@
+"""
+Enhanced dependencies for ai-coding-agent
+增强版依赖包
+"""
+
+# Core dependencies
+python-dotenv>=1.0.0
+
+# Vector database
+chromadb>=0.4.0
+
+# Embedding models
+sentence-transformers>=2.2.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-html>=3.2.0
+pytest-xdist>=3.3.0
+pytest-benchmark>=4.0.0
+
+# Code quality
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.4.0
+
+# Performance
+psutil>=5.9.0
+memory-profiler>=0.61.0
+
+# Documentation
+mkdocs>=1.5.0
+mkdocs-material>=9.1.0
+
+# Utilities
+tqdm>=4.65.0
+rich>=13.0.0
+tabulate>=0.9.0

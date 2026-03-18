@@ -1,0 +1,17 @@
+.ai/
+.cache/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.pytest_cache/
+.mypy_cache/
+node_modules/
+dist/
+build/
+.serena/
+.codex/tasks/
+.codex/config.toml
+!.codex/config.toml.example
